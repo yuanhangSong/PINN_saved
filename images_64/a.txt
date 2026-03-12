@@ -1,0 +1,3 @@
+# 64*64用于ConvLSTM-PyTorch
+# 128*128用于predrnn-pytorch
+# 两种方法输入都是10个jpg

@@ -1,0 +1,7 @@
+exp_name = gibson_c3d
+data_dir = datasets/gibson_c3d
+split_file = datasets/gibson_c3d/split_scene.npz
+input_data_glob = /*/mesh_z_up.obj
+num_dim = 3
+num_samples = 1000000 
+# 野外环境wilds 

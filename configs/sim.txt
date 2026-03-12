@@ -1,0 +1,7 @@
+exp_name = sim
+data_dir = datasets/sim
+split_file = datasets/sim/split_scene.npz
+input_data_glob = /*/mesh_z_up.obj
+num_dim = 3
+num_samples = 1000000 
+# 真实场景 5根柱子

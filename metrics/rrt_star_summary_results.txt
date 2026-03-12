@@ -1,0 +1,8 @@
+--- 评估指标结果 ---
+Total Trials: 200, Successful (time < 15s): 158
+Success Rate (%): 79.00
+Path Length (m): 17.83 ± 1.04
+Planning Time (s): 9.51 ± 0.83
+Smoothness (avg_turn_rad): 0.90 ± 0.21
+Safety Margin (m): 0.15 ± 0.12
+--------------------

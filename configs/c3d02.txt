@@ -1,0 +1,7 @@
+exp_name = c3d02
+data_dir = datasets/c3d02
+split_file = datasets/c3d02/split_scene.npz
+input_data_glob = /*/mesh_z_up.obj
+num_dim = 3
+num_samples = 1000000 
+# cubes环境

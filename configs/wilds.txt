@@ -1,0 +1,6 @@
+exp_name = wilds
+data_dir = datasets/wilds
+split_file = datasets/wilds/split_scene.npz
+input_data_glob = /*/mesh_z_up.obj
+num_dim = 3
+num_samples = 500000 

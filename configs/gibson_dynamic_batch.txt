@@ -1,0 +1,7 @@
+# 4个时刻obj
+exp_name = gibson_dynamic_batch
+data_dir = datasets/gibson_dynamic
+split_file = datasets/gibson_dynamic/split_scene.npz
+input_data_glob = /*/mesh_t*.obj
+num_dim = 3
+num_samples = 1000000 
